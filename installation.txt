@@ -1,3 +1,5 @@
+create a EC2 instace on aws and then connect it using Git bash/putty then Follow below steps
+
 1. Create IAM User & Install AWS CLI in server
 
 sudo apt update
